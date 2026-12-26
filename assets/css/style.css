@@ -1652,3 +1652,165 @@ h6 {
   font-size: 20px;
   color: red; /* Sets the text color */
 }
+
+/*--------------------------------------------------------------
+# 2027 additions (registration, programme topics, faculty, contact)
+--------------------------------------------------------------*/
+.qr-img {
+  background: #fff;
+  padding: 6px;
+  border-radius: 8px;
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+}
+
+#hero .hero-deadline {
+  margin-top: 20px;
+  font-weight: 700;
+}
+
+/* Registration and fees */
+#fees {
+  padding: 60px 0;
+}
+
+#fees .fee-card {
+  background: #fff;
+  border-radius: 12px;
+  border-top: 5px solid #f82249;
+  box-shadow: 0 4px 18px rgba(14, 27, 77, 0.12);
+  padding: 28px 24px 18px 24px;
+  text-align: center;
+  height: 100%;
+}
+
+#fees .fee-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+#fees .fee-card .price {
+  font-size: 40px;
+  font-weight: 700;
+  color: #f82249;
+  margin-bottom: 6px;
+}
+
+#fees .fee-card p {
+  margin-bottom: 8px;
+}
+
+#fees .fee-pay {
+  margin-top: 40px;
+}
+
+#fees .fee-deadline {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0e1b4d;
+  margin-bottom: 20px;
+}
+
+#fees .fee-scan {
+  margin: 30px 0 10px 0;
+}
+
+#fees .fee-help {
+  max-width: 640px;
+  margin: 20px auto 0 auto;
+  font-size: 15px;
+}
+
+/* Programme topics and schedule */
+#schedule .topics {
+  background: #fff;
+  border-radius: 10px;
+  padding: 22px 26px 8px 26px;
+  margin-bottom: 30px;
+}
+
+#schedule .topics h3,
+#schedule .schedule-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+#schedule .topics-note {
+  color: #f82249;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+#schedule .topics-sub {
+  margin-bottom: 8px;
+}
+
+#schedule .topic-list {
+  padding-left: 20px;
+}
+
+#schedule .topic-list li {
+  margin-bottom: 10px;
+}
+
+#schedule .topic-list ul {
+  margin-top: 6px;
+}
+
+#schedule .schedule-title {
+  margin-top: 10px;
+}
+
+#schedule .schedule-item.schedule-group {
+  background-color: #0e1b4d;
+  border-bottom: 0;
+}
+
+#schedule .schedule-item.schedule-group h4 {
+  color: #fff;
+  margin: 0;
+}
+
+#schedule .programme-download,
+.programme-download {
+  margin-top: 40px;
+}
+
+/* Faculty */
+#faculty {
+  padding: 60px 0;
+}
+
+#faculty .faculty-card {
+  background: #fff;
+  border: 1px solid #e3e8f8;
+  border-radius: 12px;
+  padding: 24px 16px 8px 16px;
+  text-align: center;
+  height: 100%;
+  box-shadow: 0 2px 10px rgba(14, 27, 77, 0.06);
+}
+
+#faculty .faculty-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: #0e1b4d;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 44px;
+  margin: 0 auto 14px auto;
+}
+
+#faculty .faculty-card h4 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Contact */
+#contact .contact-info address {
+  margin-bottom: 14px;
+}
