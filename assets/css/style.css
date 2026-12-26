@@ -1814,3 +1814,21 @@ h6 {
 #contact .contact-info address {
   margin-bottom: 14px;
 }
+
+/* Red-team fixes: main buttons are bigger, and stay readable on hover on light sections */
+#hero .buy-tickets,
+#fees .buy-tickets,
+.programme-download .buy-tickets {
+  display: inline-block;
+  margin: 0;
+  padding: 13px 34px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+#fees .buy-tickets:hover,
+.programme-download .buy-tickets:hover {
+  background: #d41a3d;
+  border-color: #d41a3d;
+  color: #fff;
+}
