@@ -1832,3 +1832,15 @@ h6 {
   border-color: #d41a3d;
   color: #fff;
 }
+
+/* 2027 update: CMC emblem, faculty profiles */
+#header #logo img { max-height: 60px; }
+@media (max-width: 992px) { #header #logo img { max-height: 48px; } }
+#footer .footer-top .footer-info img { height: 90px; }
+#faculty .faculty-photo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 14px; }
+#faculty .faculty-card { height: 100%; font-size: 14px; }
+#faculty .faculty-role { font-weight: 700; color: #0e1b4d; }
+#faculty details { text-align: left; margin-bottom: 14px; }
+#faculty summary { cursor: pointer; text-align: center; color: #f82249; }
+#faculty details ul { padding-left: 18px; margin: 8px 0 0 0; }
+#schedule .programme-info { margin-top: 30px; }
