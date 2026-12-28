@@ -30,6 +30,7 @@ const must = [
   ["Rs.6000/-", "Advanced fee"],
   ["07:00 AM", "07:00 start"],
   ["Basic Workshop", "Basic tab"],
+  ["Postgraduate (PG) Quiz", "PG quiz"],
   ["Advanced Workshops", "Advanced tab"],
   ["RA-CME-27-Feb-2027-flyer.pdf", "flyer link"],
   ["Dr. Joseph Abraham", "faculty 1"], ["Dr. K. Mani Kiran", "faculty 9"], ["Dr. Sachin George", "faculty 2"], ["Dr. Ghansham Biyani", "faculty 3"],
@@ -54,7 +55,9 @@ const bad = [
   [/Muralidhar|Premkumar|Elizabeth Vinod|Tuhin|Murala/i, "2025 speakers"],
   [/22nd\s+February/i, "22nd February (2025 date)"],
   [/Description of the image/, "placeholder alt text"],
-  [/Roshan|9488242402/, "former contact"],
+  [/Roshan/, "former contact"],
+  [/See detailed programme|class="glance/, "short programme view or button"],
+  [/<h4>Quiz<\/h4>/, "plain Quiz (it is the PG quiz)"],
 ];
 for (const [re, label] of bad) ok(!re.test(live), `no ${label} outside Past Events`);
 

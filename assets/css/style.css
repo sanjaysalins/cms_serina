@@ -1845,14 +1845,7 @@ h6 {
 #faculty details ul { padding-left: 18px; margin: 8px 0 0 0; }
 #schedule .programme-info { margin-top: 30px; }
 
-/* 2027 round 3: short programme, faculty pop-ups */
-#schedule .glance-topics { font-weight: 700; color: #0e1b4d; text-align: center; margin: 24px 0 12px; }
-#schedule .glance-list { list-style: none; padding: 0; margin: 0 0 20px; }
-#schedule .glance-list li { display: flex; gap: 16px; padding: 9px 12px; border-left: 3px solid #f82249; margin-bottom: 6px; background: #f6f7fd; }
-#schedule .glance-list time { flex: 0 0 82px; font-weight: 700; color: #0e1b4d; }
-#schedule .programme-detail > summary { list-style: none; cursor: pointer; width: fit-content; margin: 0 auto 20px; padding: 10px 26px; border: 2px solid #f82249; border-radius: 50px; color: #f82249; font-weight: 700; }
-#schedule .programme-detail > summary::-webkit-details-marker { display: none; }
-#schedule .programme-detail > summary:hover, #schedule .programme-detail[open] > summary { background: #f82249; color: #fff; }
+/* 2027 round 3: programme colours, faculty pop-ups */
 #faculty .faculty-areas { font-size: 13px; color: #555; }
 #faculty .profile-btn { background: none; border: 2px solid #f82249; border-radius: 50px; color: #f82249; font-weight: 700; padding: 6px 20px; margin-bottom: 8px; }
 #faculty .profile-btn:hover { background: #f82249; color: #fff; }
@@ -1864,6 +1857,6 @@ h6 {
 #faculty .cv-link { display: block; font-weight: 700; margin-bottom: 8px; }
 /* detailed timings coloured like the programme tables in the Word file */
 #schedule .programme-detail .schedule-item { border-bottom: 1px solid #45b0e1; }
-#schedule .programme-detail .schedule-item:nth-of-type(odd) { background: #c1e4f5; }
+#schedule .programme-detail .schedule-item:not(.schedule-group):nth-of-type(odd) { background: #c1e4f5; }
 #advanced-workshops .programme-detail .schedule-item { border-bottom-color: #f1a983; }
-#advanced-workshops .programme-detail .schedule-item:nth-of-type(odd) { background: #fae2d5; }
+#advanced-workshops .programme-detail .schedule-item:not(.schedule-group):nth-of-type(odd) { background: #fae2d5; }

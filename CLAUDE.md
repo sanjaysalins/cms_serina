@@ -36,7 +36,7 @@ brief/<year>/
 7. Write `to_send/EMAIL.txt`: simple, what changed and what we still need. Publish before it is sent.
 
 ## Current state: 2027 edition (Saturday 27 Feb 2027, register and pay by Mon 15 Feb 2027)
-- `index.html` - the live page. Sections: hero, About, Register (`#fees`: fees, register button, QR, flyer link), Programme (`#schedule`: Basic and Advanced tabs, each a short view plus a "See detailed programme" block; fees and contact), Faculty (`#faculty`, short cards; full profiles are pop-ups after `</main>`), Venue, Contact, Past Events (2025, 2024), footer. It also carries Open Graph tags and Event JSON-LD.
+- `index.html` - the live page. Sections: hero, About, Register (`#fees`: fees, register button, QR, flyer link), Programme (`#schedule`: Basic and Advanced tabs, each showing topics and the colour-banded timings; fees and contact), Faculty (`#faculty`, short cards; full profiles are pop-ups after `</main>`), Venue, Contact, Past Events (2025, 2024), footer. It also carries Open Graph tags and Event JSON-LD.
 - `index-2025.html`, `index-2024.html` - archived old pages. Both are `noindex`. The owner chose to **leave them online**; do not offer to delete them again. The 2025 page still has the old 2025 sign-up link.
 - No Word download any more (client, 27 Dec 2026: show the programme, fees and contacts on the page, not as a .docx).
 - `assets/docs/RA-CME-27-Feb-2027-flyer.pdf` - the 2027 flyer supplied by the client's team, published unchanged. Linked from `#fees`. Our own layout (`tools/flyer/`) is the standby.
