@@ -36,10 +36,10 @@ brief/<year>/
 7. Write `to_send/EMAIL.txt`: simple, what changed and what we still need. Publish before it is sent.
 
 ## Current state: 2027 edition (Saturday 27 Feb 2027, register and pay by Mon 15 Feb 2027)
-- `index.html` - the live page. Sections: hero, About, Register (`#fees`: fees, register button, QR, flyer link), Programme (`#schedule`: Basic and Advanced tabs, fees and contact), Faculty (`#faculty`, photo and CV cards), Venue, Contact, Past Events (2025, 2024), footer. It also carries Open Graph tags and Event JSON-LD.
+- `index.html` - the live page. Sections: hero, About, Register (`#fees`: fees, register button, QR, flyer link), Programme (`#schedule`: Basic and Advanced tabs, each a short view plus a "See detailed programme" block; fees and contact), Faculty (`#faculty`, short cards; full profiles are pop-ups after `</main>`), Venue, Contact, Past Events (2025, 2024), footer. It also carries Open Graph tags and Event JSON-LD.
 - `index-2025.html`, `index-2024.html` - archived old pages. Both are `noindex`. The owner chose to **leave them online**; do not offer to delete them again. The 2025 page still has the old 2025 sign-up link.
 - No Word download any more (client, 27 Dec 2026: show the programme, fees and contacts on the page, not as a .docx).
-- `assets/docs/RA-CME-27-Feb-2027-flyer.pdf` - the 2027 flyer in the 2025 layout (A4, clickable links). Linked from `#fees`.
+- `assets/docs/RA-CME-27-Feb-2027-flyer.pdf` - the 2027 flyer supplied by the client's team, published unchanged. Linked from `#fees`. Our own layout (`tools/flyer/`) is the standby.
 - `assets/img/qr-register-2027.png` - the client's registration QR (resized). It decodes to `https://bit.ly/49KeRrH?r=qr`.
 - Registration is a Google Apps Script form behind `https://bit.ly/49KeRrH` (registration only; the payment link is emailed to registrants). Do not submit it as a test.
 
@@ -50,7 +50,7 @@ Footer line "Page last updated: ..." must be updated on every edit.
 
 ## Content rules
 - Hours 7:00 AM to 5:00 PM (first and last slots of her Word programme).
-- Faculty cards use only the one-slide CVs (no phone, email or address). Photos are in `assets/img/faculty-2027/`.
+- Faculty text comes from their CVs, rewritten by hand: career facts only (no phone, email, address or family). Never upload the CV files as sent. Long CVs are linked as cleaned copies in `assets/docs/cv/` (contacts, address, family and certificates removed). Photos are in `assets/img/faculty-2027/`.
 - Client decisions, open questions and anything about the client stay in `brief/2027/NOTES_PRIVATE.md`. This file is public, and Netlify serves it.
 
 ## Rolling the site to a new year (checklist)
@@ -62,7 +62,7 @@ Footer line "Page last updated: ..." must be updated on every edit.
 
 ## Flyer
 All words are in one block at the top of `tools/flyer/build_flyer.cjs`. The QR comes from `assets/img/qr-register-2027.png`.
-Run `node tools/flyer/build_flyer.cjs brief/<year>/v<N>/to_send`, copy the PDF to `assets/docs/RA-CME-27-Feb-2027-flyer.pdf`, and push when the owner says so.
+Run `node tools/flyer/build_flyer.cjs brief/<year>/v<N>/to_send`. This builds the standby only: the live PDF is the client team's, so do not overwrite it unless the owner says so.
 
 ## Gotchas
 - Working files are CRLF on this Windows PC. Exact-text edits can miss; use line-ending tolerant replacements, and check with `git diff --ignore-cr-at-eol`.
@@ -72,5 +72,5 @@ Run `node tools/flyer/build_flyer.cjs brief/<year>/v<N>/to_send`, copy the PDF t
 
 ## Still open (not done)
 - See `brief/2027/NOTES_PRIVATE.md`.
-- Old public files that nothing links to any more: `files.zip`, `assets/img/2025.zip`, `speaker-details.html`, `forms/contact.php` (template code), `hero-bg.jpg.bk*`, the old 2025 QR image.
+- Old public files that nothing links to any more: `files.zip`, `assets/img/2025.zip`, `speaker-details.html`, `forms/contact.php` (template code), the old 2025 QR image.
 - Not checked by eye: layout, tabs and phone view of the live page (the owner asked that nothing opens a browser automatically).

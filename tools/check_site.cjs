@@ -21,9 +21,9 @@ const must = [
   ["15th February, 2027", "registration deadline"],
   ["https://bit.ly/49KeRrH", "2027 payment link"],
   ["qr-register-2027.png", "2027 QR image"],
-  ["+91-9488242402", "Dr. Roshan phone"],
+  ["+91-9655090656", "Dr. Joy phone"],
   ["+91-9787685692", "Dr. Cherian phone"],
-  ["Dr. Edward L Roshan", "Dr. Roshan name"],
+  ["Dr. Anisha Joy", "Dr. Joy name"],
   ["Dr. Noble Cherian", "Dr. Cherian name"],
   ["anaesthesia@cmcvellore.ac.in", "office email"],
   ["Rs.5000/-", "Basic fee"],
@@ -54,6 +54,7 @@ const bad = [
   [/Muralidhar|Premkumar|Elizabeth Vinod|Tuhin|Murala/i, "2025 speakers"],
   [/22nd\s+February/i, "22nd February (2025 date)"],
   [/Description of the image/, "placeholder alt text"],
+  [/Roshan|9488242402/, "former contact"],
 ];
 for (const [re, label] of bad) ok(!re.test(live), `no ${label} outside Past Events`);
 

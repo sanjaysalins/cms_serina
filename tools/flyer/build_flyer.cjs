@@ -21,7 +21,7 @@ const T = {
   date: ['Saturday, 27th February 2027'],
   time: ['7:00 AM - 5:00 PM'],
   venue: ['Department of Anatomy,', 'Christian Medical College,', 'Bagayam Campus,', 'Vellore - 632002, Tamil Nadu,', 'India.'],
-  contact: ['Dr. Edward L Roshan: +91-9488242402', 'Dr. Noble Cherian: +91-9787685692', 'Mon-Fri, 8 AM - 4 PM', 'Email: anaesthesia@cmcvellore.ac.in'],
+  contact: ['Dr. Anisha Joy: +91-9655090656', 'Dr. Noble Cherian: +91-9787685692', 'Mon-Fri, 8 AM - 4 PM', 'Email: anaesthesia@cmcvellore.ac.in'],
   fees: [['BASIC WORKSHOP', 'Rs. 5000/-'], ['ADVANCED WORKSHOPS (TWO)', 'Rs. 6000/-']],
   red1: 'Limited Slots - Open to Postgraduates & Consultants',
   red2: 'Last Date For Registration And Payment: 15th February, 2027.',
