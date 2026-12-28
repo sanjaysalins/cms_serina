@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "dependencies": {
+    "@napi-rs/canvas": "*",
+    "pdfkit": "*"
+  }
+}
