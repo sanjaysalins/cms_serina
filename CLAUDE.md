@@ -16,7 +16,7 @@ The `brief` folder also holds the planning pages, the draft email to the client,
 - `index.html` - the live page. Sections: hero, About, Register (`#fees`: fees, register button, QR, flyer link), Programme (`#schedule`: Basic and Advanced tabs, fees and contact), Faculty (`#faculty`, photo and CV cards), Venue, Contact, Past Events (2025, 2024), footer. It also carries Open Graph tags and Event JSON-LD.
 - `index-2025.html`, `index-2024.html` - archived old pages. Both are `noindex`. The owner chose to **leave them online**; do not offer to delete them again. The 2025 page still has the old 2025 sign-up link.
 - No Word download any more (client, 27 Dec 2026: show the programme, fees and contacts on the page, not as a .docx).
-- `assets/docs/RA-CME-27-Feb-2027-flyer.pdf` - **the client's own flyer**. Do not overwrite it with the local flyer builder.
+- `assets/docs/RA-CME-27-Feb-2027-flyer.pdf` - the 2027 flyer in the 2025 layout (A4, clickable links). Linked from `#fees`.
 - `assets/img/qr-register-2027.png` - the client's registration QR (resized). It decodes to `https://bit.ly/49KeRrH?r=qr`.
 - Registration is a Google Apps Script form behind `https://bit.ly/49KeRrH` (registration only; the payment link is emailed to registrants). Do not submit it as a test.
 
@@ -38,9 +38,9 @@ Footer line "Page last updated: ..." must be updated on every edit.
 5. Push only when the owner says so. After the push, poll the live URL for a new string, then check that served files are byte-identical to the originals.
 
 ## Flyer (local-only source)
-`brief/2027/flyer/build_flyer.cjs` draws the flyer in the 2025 layout and writes a PDF, a PNG and a WhatsApp JPG to `brief/2027/flyer/out/`.
+`brief/2027/v2/flyer-first-design/build_flyer.cjs` draws the flyer in the 2025 layout and writes a PDF, a PNG and a WhatsApp JPG to the `out/` folder beside it.
 All words are in one block at the top. Needs `npm install @napi-rs/canvas pdfkit` and `FLYER_TOOLS` pointing at that `node_modules` folder. The PDF has a hidden text layer and four links (QR, short link, website, email).
-This builder made the first draft. The site now serves the client's own flyer, so do not copy the builder output over it.
+When the flyer changes, copy the PDF to `assets/docs/RA-CME-27-Feb-2027-flyer.pdf`, push when the owner says so, and re-attach it to the email.
 
 ## Gotchas
 - Working files are CRLF on this Windows PC. Exact-text edits can miss; use line-ending tolerant replacements, and check with `git diff --ignore-cr-at-eol`.
