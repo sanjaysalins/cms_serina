@@ -59,7 +59,9 @@ const bad = [
   [/See detailed programme|class="glance/, "short programme view or button"],
   [/<h4>Quiz<\/h4>/, "plain Quiz (it is the PG quiz)"],
 ];
-for (const [re, label] of bad) ok(!re.test(live), `no ${label} outside Past Events`);
+// faculty pop-ups hold career history, so earlier years are fine there
+const noProfiles = live.replace(/<div class="modal fade faculty-modal"[\s\S]*?(?=<div class="modal fade faculty-modal"|<footer)/g, "");
+for (const [re, label] of bad) ok(!re.test(label === "the year 2025" ? noProfiles : live), `no ${label} outside Past Events`);
 
 // 4. Past Events must carry the 2025 and 2024 events
 ok(pe && /2025/.test(pe[0]) && /drive.google.com\/drive\/folders/.test(pe[0]), "Past Events has the 2025 event + Drive folder");
